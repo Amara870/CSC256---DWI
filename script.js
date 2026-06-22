@@ -1,31 +1,20 @@
-// name variable
-let Name = "Amara Hill";
+function saveInfo() {
+    let txtUsername = document.getElementById("txtUsername");
+    let txtSkill = document.getElementById("txtSkill");
+    let txtWeapon = document.getElementById("txtWeapon");
+    let numHealth = document.getElementById("numHealth");
+    let numPoints = document.getElementById("numPoints");
 
-// degree variable
-let Degree = "Advancing Computer Science";
+    let output = "Username: " + txtUsername.value + "\n\n" +
+        "Special Skill: " + txtSkill.value + "\n\n" +
+        "Weapon: " + txtWeapon.value + "\n\n" +
+        "Health: " + numHealth.value + "\n\n" +
+        "Total Points: " + numPoints.value;
+    document.getElementById("textHero").value = output;
 
-// email variable
-let Email = "ahill87105@uat.edu";
-
-// graduation date variable
-let gradDate = "January 2027";
-
-let Hobby = "Baking";
-
-function loadData() {
-    // assign variables to data
-    // name variable to name data
-    document.getElementById("divName").textContent = Name;
-
-    // major variable to name data
-    document.getElementById("divMajor").textContent = Degree;
-
-    // email variable to email data
-    document.getElementById("divEmail").textContent = Email;
-
-    // graduation date variable to graduation data
-    document.getElementById("divDate").textContent = gradDate;
-
-    // hobby variable to hobby data
-    document.getElementById("divHobby").textContent = Hobby;
+    txtUsername.value = "";
+    txtSkill.value = "";
+    numHealth.value = "";
+    numPoints.value = "";
+    txtWeapon.value = "";
 }
